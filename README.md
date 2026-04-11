@@ -1,16 +1,47 @@
-## Hi there 👋
+## Hi there 👋 I'm KirinNova ✨
 
-<!--
-**KirinNova/KirinNova** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> 一个爱折腾的开发者，专注于把想法变成好用的工具。
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔨 目前在做的事
+- 📱 安卓设备定制与刷机工具开发，专注设备分区调整、系统优化与模块适配
+- 🐍 Python 图形界面开发，把命令行脚本改造为易用的可视化工具
+- ⚙️ 自动化脚本与实用小工具，解决日常折腾中的各种痛点
+
+### 🌱 正在学习
+- 跨平台 GUI 开发优化技巧
+- 安卓系统底层调试与定制
+- 脚本工具的兼容性与稳定性提升
+
+### 🤝 想一起合作的方向
+- 开源的安卓刷机/救砖工具项目
+- 轻量级 Python 实用工具开发
+- 面向新手的折腾向教程与工具
+
+### 🙋 正在寻求帮助
+- 多分辨率下的 GUI 界面适配方案
+- 复杂设备环境下的工具兼容性问题
+
+### 💬 可以问我这些
+- Python 脚本与图形界面开发（踩坑指南）
+- 安卓刷机、分区扩容、Magisk 模块使用
+- 批处理脚本转 Python 工具开发
+
+### 📫 怎么联系我
+- 可以直接在 GitHub 给我发消息或留言或在🐧群874256608中联系我
+- 同好欢迎一起交流折腾经验！
+
+### 😄 代词
+He/Him
+
+### ⚡ 有趣的小事实
+- 比起写完美的代码，我更擅长把“黑框命令行”改成好看的图形界面
+- 经常为了解决一个“窗口抖动”的小问题，调试到深夜
+
+---
+
+### 🛠️ 技术栈
+Python / Tkinter / 批处理脚本 / 安卓系统调试 / Git
+
+---
